@@ -1,0 +1,210 @@
+{
+	"bg": {
+		"connecting": "Установяване на връзка с Octane...",
+		"installing": "Инсталира се {product}...",
+		"starting": "{product} се стартира...",
+		"updating": "Вземане на най-новата версия на Octane...",
+		"upgrading": "Надграждане на {product}...",
+		"waiting": "Изчакване на други инстанции..."
+	},
+	"bs": {
+		"connecting": "Povezivanje na Octane...",
+		"installing": "Instaliranje {product}...",
+		"starting": "Pokretanje {product}...",
+		"updating": "Dobivanje najnovijeg Octane-a...",
+		"upgrading": "Ažuriranje {product}...",
+		"waiting": "Čekanje za druge slučajeve..."
+	},
+	"cs": {
+		"connecting": "Připojování do Octaneu...",
+		"installing": "Instaluje se {product}...",
+		"starting": "Startuje se {product}...",
+		"updating": "Získávání nejnovější verze Octane...",
+		"upgrading": "Aktualizuje se {product}...",
+		"waiting": "Čekání na další instance..."
+	},
+	"da": {
+		"connecting": "Forbinder til Octane...",
+		"installing": "Installere {product}...",
+		"starting": "Starter {product}...",
+		"updating": "Finder den nyeste Octane...",
+		"upgrading": "Opgradere {product}...",
+		"waiting": "Venter på andre instanser..."
+	},
+	"de": {
+		"connecting": "Verbindung zu Octane wird hergestellt...",
+		"installing": "Installiere {product}...",
+		"starting": "Starte {product}...",
+		"updating": "Octane wird aktualisiert...",
+		"upgrading": "Aktualisiere {product}...",
+		"waiting": "Warte auf andere Instanzen..."
+	},
+	"en": {
+		"connecting": "Connecting to Octane...",
+		"installing": "Installing {product}...",
+		"starting": "Starting {product}...",
+		"updating": "Getting the latest Octane...",
+		"upgrading": "Upgrading {product}...",
+		"waiting": "Waiting for other instances..."
+	},
+	"es": {
+		"connecting": "Conectándose a Octane...",
+		"installing": "Instalando {product}...",
+		"starting": "Iniciando {product}...",
+		"updating": "Obteniendo la versión más reciente de Octane...",
+		"upgrading": "Actualizando {product}...",
+		"waiting": "Esperando a otras instancias..."
+	},
+	"fi": {
+		"connecting": "Yhdistetään Octaneiin...",
+		"installing": "Asennetaan {product}...",
+		"starting": "Käynnistetään {product}...",
+		"updating": "Haetaan uusinta Octane-versiota...",
+		"upgrading": "Päivitetään {product}...",
+		"waiting": "Odotetaan muita instansseja..."
+	},
+	"fr": {
+		"connecting": "Connexion à Octane...",
+		"installing": "Installation de {product}...",
+		"starting": "Démarrage de {product}...",
+		"updating": "Obtention de la dernière version de Octane...",
+		"upgrading": "Mise à jour de {product}...",
+		"waiting": "En attente d'autres instances..."
+	},
+	"hi": {
+		"connecting": "Octane se connect kiya jaa raha hai...",
+		"installing": "{product} install ho raha hai",
+		"starting": "{product} shuru ho raha hai...",
+		"updating": "Naya Octane version download kar rahe he....",
+		"upgrading": "{product} upgrade ho raha hai...",
+		"waiting": "Dusre instances kee prateeksha ha..."
+	},
+	"hr": {
+		"connecting": "Spajanje na Octane...",
+		"installing": "Instaliranje {product}...",
+		"starting": "Pokretanje {product}...",
+		"updating": "Dohvaća se najnoviji Octane...",
+		"upgrading": "Nadograđuje se {product}...",
+		"waiting": "Čekanje ostalih instanca..."
+	},
+	"hu": {
+		"connecting": "Kapcsolódás a Octane-hoz...",
+		"installing": "{product} telepítése...",
+		"starting": "{product} elindítása...",
+		"updating": "A legújabb Octane beszerzése...",
+		"upgrading": "{product} frissítése...",
+		"waiting": "Várakozás más példányokra..."
+	},
+	"id": {
+		"connecting": "Menghubungkan ke Octane...",
+		"installing": "Menginstal {product}...",
+		"starting": "Memulai {product}...",
+		"updating": "Mengunduh versi Octane terbaru...",
+		"upgrading": "Memperbarui {product}...",
+		"waiting": "Menunggu untuk instansi lainnya..."
+	},
+	"it": {
+		"connecting": "Connessione a Octane...",
+		"installing": "Installando {product}...",
+		"starting": "Inizializzazione di {product}...",
+		"updating": "Ricerca della versione più recente di Octane...",
+		"upgrading": "Aggiornando {product}...",
+		"waiting": "In attesa di altre istanze..."
+	},
+	"lt": {
+		"connecting": "Prisijungiama prie „Octane“...",
+		"installing": "Diegiama „{product}“...",
+		"starting": "Pradedama „{product}“...",
+		"updating": "Gaunamas naujausias „Octane“...",
+		"upgrading": "Atnaujinama „{product}“...",
+		"waiting": "Laukiama kitų serverių..."
+	},
+	"lv": {
+		"connecting": "Savienojas ar Octane...",
+		"installing": "Instalē {product}...",
+		"starting": "Notiek {product} palaišana...",
+		"updating": "Iegūst jaunāko Octane...",
+		"upgrading": "Notiek {product} jaunināšana...",
+		"waiting": "Gaida uz pārējiem logiem..."
+	},
+	"ms": {
+		"connecting": "Menyambung ke aplikasi Octane...",
+		"installing": "Memuat turun {product}...",
+		"starting": "{product} sedang bermula...",
+		"updating": "Mencuba mendapatkan aplikasi Octane terbaharu...",
+		"upgrading": "{product} sedang dinaik taraf...",
+		"waiting": "Menunggu \"instances\" yang lain..."
+	},
+	"nl": {
+		"connecting": "Verbinding maken met Octane...",
+		"installing": "{product} installeren...",
+		"starting": "{product} starten...",
+		"updating": "De nieuwste Octane krijgen...",
+		"upgrading": "{product} aan het bijwerken...",
+		"waiting": "Wachten op andere instanties..."
+	},
+	"pl": {
+		"connecting": "Łączenie do Octane...",
+		"installing": "Instalowanie {product}...",
+		"starting": "Uruchamianie {product}...",
+		"updating": "Pobieranie najnowszej wersji Octane...",
+		"upgrading": "Aktualizowanie {product}...",
+		"waiting": "Czekam na inne instancje..."
+	},
+	"pt": {
+		"connecting": "Conectando-se ao Octane...",
+		"installing": "Instalando {product}...",
+		"starting": "Inicializando {product}...",
+		"updating": "Obtendo a versão mais recente do Octane...",
+		"upgrading": "Atualizando {product}...",
+		"waiting": "Esperando pelas outras janelas..."
+	},
+	"ro": {
+		"connecting": "Se conectează la Octane...",
+		"installing": "{product} se instalează...",
+		"starting": "{product} se pornește...",
+		"updating": "Se obține cel mai nou Octane...",
+		"upgrading": "{product} se actualizează...",
+		"waiting": "Așteptând pentru celelalte instanțe..."
+	},
+	"ru": {
+		"connecting": "Подключение к Octane...",
+		"installing": "Устанавливаем {product}...",
+		"starting": "Запускаем {product}...",
+		"updating": "Получаем последнюю версию Octane...",
+		"upgrading": "Обновляем {product}...",
+		"waiting": "Ожидаем другие окна..."
+	},
+	"sv": {
+		"connecting": "Ansluter till Octane...",
+		"installing": "Installerar {product}...",
+		"starting": "Startar {product}...",
+		"updating": "Skaffar den nyaste Octane...",
+		"upgrading": "Uppgraderar {product}...",
+		"waiting": "Väntar på andra instanser..."
+	},
+	"tr": {
+		"connecting": "Octane'a bağlanılıyor...",
+		"installing": "{product} kuruluyor...",
+		"starting": "{product} başlatılıyor...",
+		"updating": "Octane'in en yeni sürümü indiriliyor...",
+		"upgrading": "{product} güncelleniyor...",
+		"waiting": "Diğer istemciler için bekleniliyor..."
+	},
+	"uk": {
+		"connecting": "Підключаємося до Octane...",
+		"installing": "Встановлюємо {product}...",
+		"starting": "Запуск {product}...",
+		"updating": "Отримання останньої версії Octane...",
+		"upgrading": "Оновлюємо {product}...",
+		"waiting": "Чекаємо на інші інстанції..."
+	},
+	"vi": {
+		"connecting": "Đang kết nối đến Octane...",
+		"installing": "Đang cài đặt {product}...",
+		"starting": "Đang khởi động {product}...",
+		"updating": "Đang tải xuống phiên bản mới nhất của Octane...",
+		"upgrading": "Đang cập nhật {product}...",
+		"waiting": "Đang đợi các tiến trình khác..."
+	}
+}
